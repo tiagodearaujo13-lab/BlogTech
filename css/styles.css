@@ -1,0 +1,93 @@
+/*Limpar formatações padrão*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-size: 1em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #f6f3f3;
+    background-color: #000;   
+}
+
+/* Layout */
+#cabeçario {
+    background-color: #de0000;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #f6f3f3;
+}
+
+#logo, #menu {
+   padding: 10px;
+}
+
+#area-princinpal {
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+#postagem {
+    width: 660px;
+    margin: 4px;
+    float: left;
+}
+
+#lateral {
+    width: 240px;
+    margin: 4px;
+    float: right;
+}
+
+.postagem1 {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#footer {
+    clear: both;
+    text-align: center;
+    background-color: #de0000;
+}
+
+/* Firmatação do menu */
+
+a {
+   text-decoration: none;
+}
+
+a:link, a:visited {
+    color: #000;
+    padding: 10px 12px;
+}
+
+a:hover {
+    color: #f6f3f3;
+    background: #000;
+}
+
+/* Formatações Gerais */
+
+h1 {
+   color: #f6f3f3;
+   font-size: 2.5em; 
+}
+
+.preto {
+    color: #000;
+}
+
+h2 {
+    color: #f6f3f3;
+}
+
+.paragrafo{
+    font-size: 0.8m;
+    border-bottom: 1px solid #de0000;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    display: block;
+    
+}
